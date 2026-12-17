@@ -465,6 +465,3 @@ try:
 
 except ValueError:
     st.error("Revise que los campos numéricos sean válidos.")
-```[cite: 4]
-
-Si necesitás agregar algún tope mínimo distinto para este ejercicio o modificar porcentajes de descuento/cuotas, avisame y lo sumamos.
